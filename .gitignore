@@ -2,8 +2,8 @@
 .swiftpm/
 build/
 *.app
-.env
-.env.*
 !.env.example
 .DS_Store
 *.log
+config.bat
+node_modules
